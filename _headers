@@ -1,0 +1,5 @@
+# Cabeceras de Cloudflare (Workers Static Assets). Solo va con caché larga lo que lleva la versión en el nombre:
+# Three.js no cambia nunca (si se actualiza, cambia el nombre: lib/three.rNNN.min.js). js/ y css/ llevan ?v= en
+# index.html, pero se siguen revalidando (304 sin cuerpo) para no depender de acordarse de subirlo.
+/lib/*
+  Cache-Control: public, max-age=31536000, immutable

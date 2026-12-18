@@ -50,7 +50,7 @@
   }
   window.addEventListener('error', function (e) { showError(e.message || ''); });
 
-  if (typeof THREE === 'undefined') { showError('Falta lib/three.min.js'); return; }
+  if (typeof THREE === 'undefined') { showError('Falta lib/three.r128.min.js'); return; }
 
   var canvas = document.getElementById('scene');
   var renderer;

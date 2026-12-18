@@ -6,7 +6,7 @@ superficie de riesgo es mínima.
 
 Aun así, si encuentras algo que pueda afectar a quien visita el sitio
 (por ejemplo, un problema en una dependencia incluida como
-`lib/three.min.js`, o en la configuración de despliegue):
+`lib/three.r128.min.js`, o en la configuración de despliegue):
 
 1. **No lo publiques en un issue abierto.**
 2. Repórtalo en privado con la función de GitHub

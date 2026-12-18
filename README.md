@@ -45,7 +45,7 @@ llega, abre puertas, suben y bajan pasajeros, cierra y sale, en ciclo.
 No necesitas instalar nada ni tener internet: **abre `index.html` con
 doble clic** en tu navegador (funciona con `file://`).
 
-- Three.js va incluido en local (`lib/three.min.js`, r128, licencia MIT).
+- Three.js va incluido en local (`lib/three.r128.min.js`, r128, licencia MIT).
 - No usa módulos ES ni CDN; todas las texturas se dibujan en código.
 
 Opcional, con servidor local:
@@ -111,7 +111,7 @@ en [ruta.casa](https://ruta.casa). Config: [`wrangler.toml`](wrangler.toml); lo 
 index.html            página principal y paneles
 css/style.css         estilos
 js/main.js            toda la escena 3D (~5 400 líneas, JS clásico, sin módulos ni build)
-lib/three.min.js      Three.js r128 local
+lib/three.r128.min.js      Three.js r128 local
 ruta/index.html       página «Roadmap» (botón Salir)
 visual-plan/          PRD-MM05.md + refs/ (fotos Wikimedia; no las carga la página)
 docs/                 imágenes de la documentación
@@ -257,7 +257,7 @@ El código de este repositorio se publica bajo la **licencia MIT**
 
 Terceros (no cubiertos por la licencia de arriba):
 
-- `lib/three.min.js` — Three.js r128, licencia MIT de sus autores.
+- `lib/three.r128.min.js` — Three.js r128, licencia MIT de sus autores.
 - `visual-plan/refs/` — fotografías de referencia de Wikimedia Commons;
   cada una conserva la licencia de su autor. **No se relicencian como
   MIT**; si reutilizas el repositorio, verifica la licencia de cada foto.
